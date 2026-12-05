@@ -1,0 +1,3 @@
+Admin User Name: admin
+Admin password: admin1234
+----------------------

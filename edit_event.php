@@ -42,6 +42,7 @@ if (isset($_POST['update_event'])) {
 <html>
 <head>
     <title>Edit Event</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
